@@ -17,13 +17,13 @@ public class CheckoutCompletePage extends BasePage {
 
     public String getPageTitle() {
         waitForUrlContains("checkout-complete");
-        return getTextOf(confirmationMessage);
+        waitForVisible(homeButton);
+        return getTextOf(pageTitle);
     }
 
     public String getConfirmationMessage(){
 
-        return waitForVisible(confirmationMessage).getText();
-
+        return getTextOf(confirmationMessage);
 
     }
 

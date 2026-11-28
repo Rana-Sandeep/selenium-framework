@@ -16,12 +16,11 @@ public class CartPage extends BasePage {
     public String getPageTitle() {
         waitForUrlContains("cart");
         waitForVisible(checkoutButton);
-        return getTextOf(itemName);
+        return getTextOf(pageTitle);
     }
 
     public String getItemName() {
-        return waitForVisible(itemName).getText();
-    }
+        return getTextOf(itemName);    }
 
     public void checkout() {
         waitForClickable(checkoutButton).click();

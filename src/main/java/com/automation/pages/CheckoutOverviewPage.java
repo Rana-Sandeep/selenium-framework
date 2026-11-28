@@ -19,8 +19,7 @@ public class CheckoutOverviewPage extends BasePage {
         return getTextOf(pageTitle);
     }
     public String getItemName() {
-
-        return getTextOf(itemTotal);
+        return getTextOf(itemName);
     }
 
     public String getItemTotal() {

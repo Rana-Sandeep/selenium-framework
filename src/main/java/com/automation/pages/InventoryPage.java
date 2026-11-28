@@ -17,7 +17,8 @@ public class InventoryPage extends BasePage{
 
     public String getPageTitle() {
         waitForUrlContains("inventory");
-        return getTextOf(cartBadge);
+        waitForVisible(backpackAddButton);
+        return getTextOf(pageTitle);
     }
 
     public void addBackpackToCart() {
@@ -27,7 +28,7 @@ public class InventoryPage extends BasePage{
     }
 
     public String getCartCount() {
-        return waitForVisible(cartBadge).getText();
+        return getTextOf(cartBadge);
     }
     public void goToCart() {
         waitForClickable(cartLink).click();
